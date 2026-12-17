@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Gerenciador de Tarefas</h1>
+        <p>Organize suas tarefas e acompanhe seus prazos em um só lugar.</p>
+    </header>
+    <main>
+        <section>
+            <h2>Adicionar nova tarefa</h2>
+
+            <form id="formulario">
+                <label for="nome">Nome da tarefa</label>
+                <input type="text" name="nome" id="nome" required>
+
+                <label for="data">Data da conclusão</label>
+                <input type="date" name="data" id="data" required>
+
+                <label for="prioridade">Qual o nível de prioridade?</label>
+                <select name="prioridade" id="prioridade" required>
+                    <option value="" disabled selected>Selecione a prioridade</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <button type="submit" id="botao-adicionar">Adicionar Tarefa</button>
+            </form>
+        </section>
+
+        <section >
+                <div class="cabecalho-tarefas">
+                    <h2>Minhas tarefas</h2>
+                    <select id="filtro-status">
+                        <option value="todas">Todas</option>
+                        <option value="pendentes">Pendentes</option>
+                        <option value="concluidas">Concluídas</option>
+                    </select>
+                </div>
+                <div class="resumo-tarefas">
+                    <div class="indicador">
+                        <span>Total</span>
+                        <strong id="total-tarefas">0</strong>
+                    </div>
+
+                    <div class="indicador">
+                        <span>Pendentes</span>
+                        <strong id="tarefas-pendentes">0</strong>
+                    </div>
+
+                    <div class="indicador">
+                        <span>Concluídas</span>
+                        <strong id="tarefas-concluidas">0</strong>
+                    </div>
+                </div>
+                
+                <ul id="lista-tarefas"></ul>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>© 2026 Gerenciador de Tarefas. Todos os direitos reservados.</p>
+        <p>Desenvolvido por Vitória Sousa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
